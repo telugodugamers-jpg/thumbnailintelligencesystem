@@ -1,0 +1,6 @@
+{
+  "name": "AI Thumbnail Intelligence",
+  "description": "An intelligent app helping creators draft high CTR hooks, select styles, compose custom image templates, score thumbnails with AI and run A/B testing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
